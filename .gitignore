@@ -1,0 +1,12 @@
+# Compiled plugin binary
+terraform-provider-closient
+
+# Terraform working files from local experiments
+.terraform/
+.terraform.lock.hcl
+*.tfstate
+*.tfstate.*
+crash.log
+
+# GoReleaser output
+dist/
